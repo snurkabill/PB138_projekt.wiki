@@ -3,8 +3,6 @@ V projekte sme sa rozhodli spracovávať nasledujúce vlastnosti výstupných d�
 ### Vote ratio 
 - pomer odpovedí áno/nie
 
-### Answers per word repetition
-
 ### Average word duration
 - per word
 - per package
