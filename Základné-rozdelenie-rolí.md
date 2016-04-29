@@ -6,6 +6,7 @@
 ##Jirka 
 - vytvorenie štatistík na základe získaných dát
 - vybrať vhodné štatistiky
+- Aktuálne návrhy [štatistík](https://github.com/snurkabill/PB138_projekt/wiki/%C5%A0tatistiky)
 
 ##Šimon 
 - Java backend
