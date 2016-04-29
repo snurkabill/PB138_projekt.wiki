@@ -1,4 +1,3 @@
-## štatistiky
 V projekte sme sa rozhodli spracovávať nasledujúce vlastnosti výstupných dát
 
 ### Vote ratio 
