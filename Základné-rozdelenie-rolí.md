@@ -2,6 +2,7 @@
 - vytvorenie databáze
 - spracovanie dát v csv-formáte
 - [mongoDB](https://docs.mongodb.org/manual/)
+- Aktuálny návrh [databáze](https://github.com/snurkabill/PB138_projekt/wiki/N%C3%A1vrh-datab%C3%A1ze)
 
 ##Jirka 
 - vytvorenie štatistík na základe získaných dát
