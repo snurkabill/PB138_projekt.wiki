@@ -13,3 +13,13 @@ $ mongorestore --db=annotator annotator/
 ```
 
 Pokud ti Mongo neběží s výchozím nastavením, viz `mongorestore --help` pro možnosti připojení.
+
+Že se kolekce správně vytvořily můžeš ověřit přes (v mongo konzoli):
+
+```
+> use annotator
+switched to db annotator
+
+> db.getCollectionNames()
+[ "activePackages", "packages", "types", "users", "votes", "words" ]
+```
