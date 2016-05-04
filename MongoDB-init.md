@@ -24,6 +24,22 @@ switched to db annotator
 [ "activePackages", "packages", "types", "users", "votes", "words" ]
 ```
 
+## Připojení k databázi z kódu
+
+Prakticky stačí:
+
+```java
+import com.mongodb.client.MongoDatabase;
+import com.mongodb.MongoClient;
+
+MongoClient client = new MongoClient(); // automaticky se připojí k lokálnímu serveru
+
+// databáze umožňuje operovat s jednotlivými záznamy
+MongoDatabase database = client.getDatabase("annotator");
+```
+
+Podrobná dokumentace, jak poskytnout informace o databázovém serveru je na http://mongodb.github.io/mongo-java-driver/3.2/driver/reference/connecting/connection-settings/
+
 ## Návrh datových struktur
 S dokumentovou databází jsme nikdo zatím nepracovali, takže je možné, že se způsob ukládání dat ještě změní, pokud při vývoji narazíme na komplikace.
 
