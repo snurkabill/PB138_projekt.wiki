@@ -16,3 +16,9 @@ Mgr. Marek Grác, Ph.D., učo 50728
 - Pavel Kučera, učo 422626 </br>
 - Šimon Struk, učo 422522 </br>
 - Jiří Vahala, učo 422802 </br>
+
+## Struktura dat, zprovoznění databáze
+https://github.com/snurkabill/PB138_projekt/wiki/MongoDB-init
+
+## Struktura aplikace
+https://github.com/snurkabill/PB138_projekt/wiki/Struktura-projektu
