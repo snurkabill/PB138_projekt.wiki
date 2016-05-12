@@ -6,10 +6,10 @@ Viz https://docs.mongodb.org/manual/installation/#mongodb-community-edition a po
 
 ## Import "schématu"
 
-Pro vytvoření kolekcí s indexy použij nástroj `mongorestore`. Nejdřív rozbal soubor `data/annotator.tar.gz` z repozitáře a pak ho importuj:
+Pro vytvoření kolekcí s indexy a testovacími daty použij nástroj `mongorestore`. 
 
 ```bash
-$ mongorestore --db=annotator annotator/
+$ mongorestore --db=annotator data/annotator/
 ```
 
 Pokud ti Mongo neběží s výchozím nastavením, viz `mongorestore --help` pro možnosti připojení.
