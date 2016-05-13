@@ -21,10 +21,9 @@ Popis základnej štruktúry projektu je k nájdeniu [TU](https://github.com/snu
 Aby uživateľ mohol označkovávať slová, je potrebné, aby bol prihlásený. Každý uživateľ  musí mať svoje konto, a teda sa na začiatku registrovať. Pre registráciu je potrebné len uživateľské meno a heslo, ktoré je ukladané vo forme hashu, pre vyššiu bezpečnosť. Na hashovanie je použitá knižnica [jbcrypt](http://www.mindrot.org/projects/jBCrypt/). 
 
 ###Odpovedanie
+Odpovedanie je uživateľsky prijateľné, a zároveň použiteľné na mobilných zariadeniach. Dôležité informácie sú sústredené na stred obrazovky. Možnosť odpovedania je umietnená na okraj, zelená znamená “áno”, červená “nie”.
 
-Odpovedanie je urobené tak, aby bolo jednoduché, a zároveň pohodlne použité aj na mobilných zariadeniach. Dôlzité informácie sú sústredené na stred obrazovky. Možnosť odpovedania je sústredená na okraj, zelená znamená “áno”, červená “nie”.
-
- Slová su generované postupne, z dopredu daného balíčka slov, a odpoveď živateľa je zaznamenávaná na následné ďaľšie spracovanie. Odpovedanie je možné kedykoľvek prerušiť, náslené otvorenie balíčku bude pokračovať na prerušenom mieste.  Uživateľ môže značkovať len balíčky jemu dostupné, ich zoznam vidí po prihlásení v sekcii “Mark Words”.
+ Slová su iterované postupne z dopredu daného balíčka slov, a odpoveď uživateľa je zaznamenávaná na následné ďaľšie spracovanie. Odpovedanie je možné kedykoľvek prerušiť, náslené znovuotvorenie balíčku bude pokračovať na prerušenom mieste.  Uživateľ môže značkovať len balíčky jemu dostupné, ich zoznam vidí po prihlásení v sekcii “Mark Words”.
 
 Ostatné dôležité informácie, ako aj navigáciu v aplikácii, obdrží uživateľ po prihlásení.
 
