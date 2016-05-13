@@ -23,7 +23,7 @@ Odpovedanie je urobené tak, aby bolo jednoduché, a zároveň pohodlne použit�
 
  Slová su generované postupne, z dopredu daného balíčka slov, a odpoveď živateľa je zaznamenávaná na následné ďaľšie spracovanie. Odpovedanie je možné kedykoľvek prerušiť, náslené otvorenie balíčku bude pokračovať na prerušenom mieste.  Uživateľ môže značkovať len balíčky jemu dostupné, ich zoznam vidí po prihlásení v sekcii “Mark Words”.
 
-Ostatné dôležité informácie, ako aj navigáciu v aplikácii, obdrží uživateľ pri prihlásení.
+Ostatné dôležité informácie, ako aj navigáciu v aplikácii, obdrží uživateľ po prihlásení.
 
 
 ###Šum
