@@ -1,4 +1,11 @@
 ##Dokumentácia Projektu
+- [Databáza](https://github.com/snurkabill/PB138_projekt/wiki/Dokumentace#datab%C3%A1za)
+- [Základná štruktura projektu](https://github.com/snurkabill/PB138_projekt/wiki/Dokumentace#z%C3%A1kladn%C3%A1-%C5%A1truktura-projektu)
+- [Prihlasovanie a Autentizácia](https://github.com/snurkabill/PB138_projekt/wiki/Dokumentace#prihlasovanie-a-autentiz%C3%A1cia)
+- [Odpovedanie](https://github.com/snurkabill/PB138_projekt/wiki/Dokumentace#odpovedanie)
+- [Šum] (https://github.com/snurkabill/PB138_projekt/wiki/Dokumentace#%C5%A0um)
+- [Statistiky] (https://github.com/snurkabill/PB138_projekt/wiki/Dokumentace#statistiky)
+
 
 ###Databáza
 
