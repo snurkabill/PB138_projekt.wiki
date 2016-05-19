@@ -8,7 +8,7 @@ Viz https://docs.mongodb.org/manual/installation/#mongodb-community-edition a po
 
 Pro vytvoření kolekcí s indexy a testovacími daty použij nástroj `mongorestore`. 
 
-```bash
+```sh
 $ mongorestore --db=annotator data/annotator/
 ```
 
